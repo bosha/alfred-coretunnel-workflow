@@ -1,5 +1,7 @@
 # Core Tunnel Control - Alfred Workflow
 
+[English](README.md) · [Русский](README_ru.md)
+
 > Control your Core Tunnel SSH tunnels directly from Alfred: list, search, connect, disconnect, toggle - instantly from your keyboard.
 
 An unofficial, lightweight Alfred workflow for **[Core Tunnel](https://codinn.com/tunnel/)**.
