@@ -1,0 +1,14 @@
+.alfredversionchecked
+prefs.plist
+
+.DS_Store
+
+.cache/
+cache/
+*.log
+
+*.tmp
+*.swp
+*~
+
+*.alfredworkflow

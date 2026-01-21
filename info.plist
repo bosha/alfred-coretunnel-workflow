@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.bosha.alfred.core-tunnel-ctl</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>180FB051-2F67-4C96-837D-CD708B472232</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>19AB052C-BE5C-4CD4-8E05-F5735C4EBCD8</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Bosha</string>
+	<key>description</key>
+	<string>Allows to list, connect and disconnect ssh tunnels configured in the Core Tunnel MacOS application</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Core Tunnel Control</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>/usr/bin/osascript -l JavaScript ./src/corectl.js toggle "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>19AB052C-BE5C-4CD4-8E05-F5735C4EBCD8</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>68</integer>
+				<key>keyword</key>
+				<string>{var:keyword}</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>pulling tunnels from Core Tunnel...</string>
+				<key>script</key>
+				<string>/usr/bin/osascript -l JavaScript ./src/corectl.js list "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>List tunnels configured in Core Tunnel</string>
+				<key>title</key>
+				<string>List Core Tunnel ssh tunnels</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>180FB051-2F67-4C96-837D-CD708B472232</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Control your Core Tunnel SSH tunnels directly from Alfred: list, search, connect, disconnect, toggle - instantly from your keyboard.
+
+
+For details see workflow github page - https://github.com/bosha/alfred-coretunnel-workflow</string>
+	<key>uidata</key>
+	<dict>
+		<key>180FB051-2F67-4C96-837D-CD708B472232</key>
+		<dict>
+			<key>xpos</key>
+			<real>35</real>
+			<key>ypos</key>
+			<real>130</real>
+		</dict>
+		<key>19AB052C-BE5C-4CD4-8E05-F5735C4EBCD8</key>
+		<dict>
+			<key>note</key>
+			<string>Turn off host bluetooth adapter</string>
+			<key>xpos</key>
+			<real>315</real>
+			<key>ypos</key>
+			<real>115</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>info</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>Error</string>
+						<string>error</string>
+					</array>
+					<array>
+						<string>Info</string>
+						<string>info</string>
+					</array>
+					<array>
+						<string>Debug</string>
+						<string>debug</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>Useful only for development purposes</string>
+			<key>label</key>
+			<string>Logging Level</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>log_level</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>corectl</string>
+				<key>placeholder</key>
+				<string>corectl</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Keyword to trigger workflow</string>
+			<key>label</key>
+			<string>Keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>keyword</string>
+		</dict>
+	</array>
+	<key>version</key>
+	<string>0.1</string>
+	<key>webaddress</key>
+	<string>https://github.com/bosha/alfred-coretunnel-workflow</string>
+</dict>
+</plist>
