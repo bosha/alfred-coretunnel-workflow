@@ -9,7 +9,7 @@ An unofficial, lightweight Alfred workflow for **[Core Tunnel](https://codinn.co
 - 🔍 Search tunnels by name (live filtering)
 - 🟢 Visual status (connected / disconnected)
 - ↵ Toggle tunnel state with Enter
-- ⚡ Fast (no background daemon, minimal overhead)
+- ⚡ Fast (uses native JavaScript for Automation which exist in all modern MacOS versions)
 - 🧩 Works with tunnel names containing special characters
 - 🖼 Custom icons for connection state
 - 🛠 Debug logging support
@@ -20,7 +20,7 @@ An unofficial, lightweight Alfred workflow for **[Core Tunnel](https://codinn.co
 
 ## 🚀 Usage
 
-Open Alfred and type the workflow keyword (default):
+Open Alfred and type the workflow keyword (default is `corectl`):
 
 ```
 corectl
@@ -29,11 +29,6 @@ corectl
 You'll see a list of all configured tunnels.
 `↵ Enter` Toggle tunnel (connect ↔ disconnect).
 Type while list is open Filter tunnels by name
-
-Example:
-
-    🟢 Jumphost socks      Connected  ↵ disconnect
-    ⚪ Dev tunnel          Disconnected  ↵ connect
 
 ## ⚙️ Configuration
 
