@@ -4,8 +4,6 @@
 
 An unofficial, lightweight Alfred workflow for **[Core Tunnel](https://codinn.com/tunnel/)**.
 
----
-
 ## ✨ Features
 
 - 🔍 Search tunnels by name (live filtering)
@@ -16,13 +14,9 @@ An unofficial, lightweight Alfred workflow for **[Core Tunnel](https://codinn.co
 - 🖼 Custom icons for connection state
 - 🛠 Debug logging support
 
----
-
 ## 📸 Screenshot
 
 ![Screenshot](./screenshot.png)
-
----
 
 ## 🚀 Usage
 
@@ -41,8 +35,6 @@ Example:
     🟢 Jumphost socks      Connected  ↵ disconnect
     ⚪ Dev tunnel          Disconnected  ↵ connect
 
----
-
 ## ⚙️ Configuration
 
 All configuration is done inside Alfred.
@@ -55,15 +47,11 @@ Alfred Preferences → Workflows → select **Core Tunnel Control** → edit the
 
 The workflow supports internal logging for debugging. Debug output appears in Alfred's workflow debugger.
 
----
-
 ## 📦 Installation
 
 1.  Download the `.alfredworkflow` file from **Releases**
 2.  Double-click it
 3.  Alfred will import the workflow automatically
-
----
 
 ## 🛠 Requirements
 
@@ -71,15 +59,11 @@ The workflow supports internal logging for debugging. Debug output appears in Al
 - Alfred 4+ (Alfred 5 recommended)
 - Core Tunnel app installed
 
----
-
 ## ⚠️ Disclaimer
 
 This project is **not affiliated with or endorsed by the Core Tunnel developer**.
 
 The Core Tunnel icon remains the property of its original author and is used here only to indicate integration. This project is non-commercial and open-source.
-
----
 
 ## Technical note: why both JavaScript (JXA) and AppleScript are used
 
@@ -99,13 +83,9 @@ For this reason, the workflow uses a hybrid approach:
 
 This keeps the implementation both robust and maintainable.
 
----
-
 ## 📄 License
 
 MIT License - free to use, modify, and distribute.
-
----
 
 ## 💬 Feedback & Contributions
 
