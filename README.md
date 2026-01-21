@@ -81,6 +81,26 @@ The Core Tunnel icon remains the property of its original author and is used her
 
 ---
 
+## Technical note: why both JavaScript (JXA) and AppleScript are used
+
+This workflow is implemented primarily in JavaScript for Automation (JXA) for structure, maintainability, and easier logic.
+
+However, interactions with the Core Tunnel app itself (listing tunnels, connecting, disconnecting) are performed by invoking AppleScript via osascript.
+
+This is intentional.
+
+Although Core Tunnel exposes an AppleScript dictionary, its scripting interface does not behave reliably when called directly from JXA’s Application("Core Tunnel") API (e.g. some object specifiers fail with "Message not understood" errors).
+The same commands work consistently when executed as plain AppleScript.
+
+For this reason, the workflow uses a hybrid approach:
+
+- JXA for program structure, parsing, filtering, logging, and Alfred integration
+- AppleScript (via osascript) for direct communication with the Core Tunnel application
+
+This keeps the implementation both robust and maintainable.
+
+---
+
 ## 📄 License
 
 MIT License - free to use, modify, and distribute.
